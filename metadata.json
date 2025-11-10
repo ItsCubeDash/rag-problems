@@ -1,0 +1,5 @@
+{
+  "name": "SynthoCorp: The Leak",
+  "description": "An interactive simulation demonstrating the risks of RAG (Retrieval-Augmented Generation) leaks through the story of a fictional corporation, SynthoCorp. Experience how a corporate knowledge base can become a source of risk and learn about potential defenses.",
+  "requestFramePermissions": []
+}
